@@ -1,0 +1,13 @@
+# A simple YAML example that defines a basic workflow for GitHub Actions.
+# This workflow runs on every push and prints "Hello, World!" using a single job.
+name: Hello World Workflow
+
+on:
+  push:
+
+jobs:
+  say_hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello World
+        run: echo "Hello, random!"
